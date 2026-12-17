@@ -1,0 +1,58 @@
+# AUT8Digital
+
+> סוכנות דיגיטל לעסקים בישראל: בניית אתרים, קידום אורגני (SEO), קידום מקומי וגוגל מפות, נראות במנועי AI (GEO/AEO), תוכן, אוטומציה, CRM, חנויות, שיפור המרות ופתרונות AI. יצירת קשר: hello@aut8.co.il
+
+עובדות: עבודה שקופה ללא הבטחת דירוגים; נכסים בבעלות הלקוח; תיק העבודות כולל פרויקטים פנימיים של המייסד (ברכה והצלחה שיפוצים, RELUNAVI) ואינו מציג לקוחות או תוצאות שלא אומתו.
+
+## שירותים
+- [בניית אתרים לעסקים](https://aut8digital.pages.dev/websites): בניית אתר עסקי מהיר, נגיש ומותאם למובייל, עם עמודי שירות, טופס פניות שמחובר ל-CRM ו-SEO טכני מהיום הראשון.
+- [קידום אורגני SEO](https://aut8digital.pages.dev/seo): קידום אורגני בגוגל לעסקים בישראל: בדיקה טכנית, מחקר ביטויים בעברית, עמודי שירות ותוכן מקצועי — עם מדידה שקופה וללא הבטחות דירוג.
+- [קידום מקומי וגוגל מפות](https://aut8digital.pages.dev/local): קידום עסק מקומי בגוגל מפות ובחיפוש לפי אזור: פרופיל עסקי מלא, עמודי אזור שירות, ביקורות אמיתיות ועקביות פרטי העסק.
+- [קידום במנועי AI — GEO ו-AEO](https://aut8digital.pages.dev/ai): הכנת האתר והמידע העסקי למנועי תשובות: ChatGPT, Gemini, Perplexity, Copilot ו-Google AI. תוכן ברור, נתונים מובנים ואמינות — ללא הבטחות.
+- [יצירת תוכן ושיווק אורגני ברשתות](https://aut8digital.pages.dev/social): תוכנית תוכן אורגנית לפייסבוק, אינסטגרם, לינקדאין, טיקטוק ויוטיוב: פוסטים, סרטונים קצרים, מדריכים ומקרי בוחן — עם מסלול פנייה ברור.
+- [אוטומציות עסקיות](https://aut8digital.pages.dev/automation): אוטומציה של קליטת לידים, מיילים, תזכורות מעקב ודוחות — עם Google Workspace וכלים שכבר יש לכם. פחות עבודה ידנית, אפס לידים שנופלים בין הכיסאות.
+- [מערכות CRM לעסקים קטנים](https://aut8digital.pages.dev/crm): הקמת CRM פשוט לעסק קטן: שלבי מכירה, מקור הגעה, תאריך מעקב, שווי עסקה ולוח בקרה — מחובר לטופס באתר.
+- [הקמת חנויות אינטרנטיות](https://aut8digital.pages.dev/ecommerce): הקמת חנות אינטרנטית (Shopify ועוד): עמודי מוצר משכנעים, מסלול רכישה קצר, סליקה ומשלוחים, SEO למוצרים ומדידה.
+- [שיפור המרות באתר](https://aut8digital.pages.dev/cro): שיפור יחס ההמרה באתר: זיהוי חסמים במסלול הפנייה, כותרות, הנעה לפעולה, טפסים, מהירות ואמון — עם מדידה לפני ואחרי.
+- [פתרונות AI לעסקים](https://aut8digital.pages.dev/ai-solutions): שילוב בינה מלאכותית בעסק בצורה אחראית: כתיבת תוכן, מענה ראשוני ללקוחות, סיכום פניות ואוטומציות — עם בקרת איכות ופרטיות.
+- [אתרים לקבלנים ושיפוצניקים](https://aut8digital.pages.dev/websites-contractors): בניית אתר לקבלני שיפוצים, חשמלאים, אינסטלטורים ובעלי מקצוע: עמודי שירות ואזורי שירות, גוגל מפות, כפתורי חיוג ווואטסאפ וקליטת פניות ל-CRM.
+- [אתרים לקליניקות ולמטפלים](https://aut8digital.pages.dev/websites-clinics): אתר לקליניקה: עמודי טיפולים ברורים, קביעת תור או פנייה פשוטה, פרטיות ונגישות, וקידום מקומי — בלי הבטחות רפואיות ובהתאם לכללי הפרסום.
+- [אתרים למכוני יופי וקוסמטיקה](https://aut8digital.pages.dev/websites-beauty): אתר למכון יופי, קוסמטיקאית או מספרה: עמודי טיפולים, גלריה אמיתית, קביעת תור בוואטסאפ, חיבור לאינסטגרם וקידום מקומי בגוגל מפות.
+
+## מדריכים
+- [איך משתמשים בבינה מלאכותית לחיסכון בזמן בעסק?](https://aut8digital.pages.dev/guide-ai-business-productivity)
+- [איך עסק יכול לשפר את הסיכוי להופיע בתשובות AI?](https://aut8digital.pages.dev/guide-ai-search-visibility)
+- [איך כותבים תוכן שמתאים למנועי תשובות (AEO)?](https://aut8digital.pages.dev/guide-answer-engine-optimization)
+- [איך מקבלים ביקורות אמיתיות ובונים מוניטין בגוגל?](https://aut8digital.pages.dev/guide-authentic-google-reviews)
+- [איך בונים סמכות מקצועית בגוגל?](https://aut8digital.pages.dev/guide-building-search-authority)
+- [איך בודקים את איכות האתר של העסק?](https://aut8digital.pages.dev/guide-business-website-audit)
+- [כמה עולה לבנות אתר עסקי ומה צריך לכלול המחיר?](https://aut8digital.pages.dev/guide-business-website-cost)
+- [איך לבחור סוכנות דיגיטל לעסק קטן?](https://aut8digital.pages.dev/guide-choose-digital-agency)
+- [שבע טעויות SEO שעסקים יכולים למנוע](https://aut8digital.pages.dev/guide-common-seo-mistakes)
+- [איך משפרים את יחס ההמרה באתר עסקי?](https://aut8digital.pages.dev/guide-conversion-rate-optimization)
+- [אילו אוטומציות בשירות לקוחות באמת חוסכות זמן?](https://aut8digital.pages.dev/guide-customer-service-automation)
+- [איך מבצעים ניתוח מתחרים מקצועי?](https://aut8digital.pages.dev/guide-digital-competitor-analysis)
+- [תוכנית שיווק דיגיטלי לעסק ב-90 יום](https://aut8digital.pages.dev/guide-digital-marketing-90-day-plan)
+- [איך מודדים אם השיווק הדיגיטלי באמת עובד?](https://aut8digital.pages.dev/guide-digital-marketing-measurement)
+- [מה זה GEO ואיך מכינים עסק לעידן החיפוש באמצעות AI?](https://aut8digital.pages.dev/guide-geo-strategy)
+- [איך משפרים פרופיל עסקי בגוגל בצורה מקצועית?](https://aut8digital.pages.dev/guide-google-business-profile-optimization)
+- [איך מקדמים עסק מקומי בגוגל מפות?](https://aut8digital.pages.dev/guide-google-maps-local-seo)
+- [איך בונים נוכחות עסקית באינסטגרם שמייצרת פניות?](https://aut8digital.pages.dev/guide-instagram-organic-business)
+- [איך בונים אתר עסקי שמייצר פניות?](https://aut8digital.pages.dev/guide-lead-generating-website)
+- [איך עושים מחקר מילות מפתח לעסק מקומי?](https://aut8digital.pages.dev/guide-local-keyword-research)
+- [איך בונים קידום מקומי לעסק ללא פרסום ממומן?](https://aut8digital.pages.dev/guide-local-organic-marketing)
+- [איך בונים אסטרטגיית תוכן אורגנית שמשרתת מכירות?](https://aut8digital.pages.dev/guide-organic-content-strategy)
+- [איך להביא לקוחות לעסק ללא פרסום ממומן?](https://aut8digital.pages.dev/guide-organic-customer-acquisition)
+- [כמה עולה קידום אורגני לעסק קטן?](https://aut8digital.pages.dev/guide-organic-seo-cost)
+- [תוך כמה זמן רואים תוצאות מקידום אורגני?](https://aut8digital.pages.dev/guide-seo-results-timeline)
+- [איך מקימים CRM לעסק קטן בלי לסבך את העבודה?](https://aut8digital.pages.dev/guide-small-business-crm)
+- [איך מנהלים לידים בלי לאבד לקוחות?](https://aut8digital.pages.dev/guide-small-business-lead-management)
+- [שיווק אורגני בטיקטוק לעסקים: איך מתחילים נכון?](https://aut8digital.pages.dev/guide-tiktok-organic-business)
+- [איך משפרים את מהירות האתר בלי לפגוע בעיצוב?](https://aut8digital.pages.dev/guide-website-speed-optimization)
+- [אתר תדמית או דף נחיתה: מה מתאים לעסק שלך?](https://aut8digital.pages.dev/guide-website-vs-landing-page)
+
+## עוד
+- [בדיקת אתר ראשונית ללא עלות](https://aut8digital.pages.dev/audit)
+- [תיק עבודות](https://aut8digital.pages.dev/portfolio)
+- [אודות](https://aut8digital.pages.dev/about)
+- [מדיניות פרטיות](https://aut8digital.pages.dev/privacy)

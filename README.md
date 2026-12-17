@@ -1,4 +1,5 @@
 # AUT8 Digital – main site (branch `site-main`)
-Push to this branch → Cloudflare Pages project `aut8digital-src` deploys automatically → live at https://aut8digital.pages.dev
-(the `aut8digital` project serves `_infra/proxy-worker.js`, which proxies static files from aut8digital-src and keeps handling `/api/leads`).
-Rollback: Cloudflare dashboard → aut8digital-src → Deployments → previous → Rollback.
+- Push to `site-main` → Cloudflare Pages project **aut8digital-src** builds automatically (static, noindex).
+- The public address **https://aut8digital.pages.dev** (project `aut8digital`) runs `_infra/proxy-worker.js`: it serves every page from aut8digital-src (removing the noindex header) and keeps handling `/api/leads` → Google Apps Script with the existing secrets.
+- So: edit → push → live in ~1 minute, same URL.
+- Rollback: Cloudflare → aut8digital-src → Deployments → previous → "Rollback to this deployment".
